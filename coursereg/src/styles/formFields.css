@@ -1,0 +1,32 @@
+.form-field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 0.75rem;
+}
+
+.form-label {
+  margin-bottom: 0.25rem;
+  font-size: 0.9rem;
+  color: #333333;
+}
+
+.form-input {
+  padding: 0.4rem 0.6rem;
+  border-radius: 4px;
+  border: 1px solid #cccccc;
+  background-color: #ffffff;
+  color: #333333;
+  font-size: 0.9rem;
+  font-family: inherit;
+}
+
+.form-error-text {
+  margin-bottom: 0.75rem;
+  color: red;
+  font-size: 0.85rem;
+}
+
+.form-error-list {
+  margin: 0.25rem 0 0 1rem;
+  padding: 0;
+}
